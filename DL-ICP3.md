@@ -18,6 +18,14 @@
 
 3.Apply the codeon 20_newsgroup data set we worked in the previous classes.
 
+There are three mistakes in the given source code.
+
+The input dimension value is missing and since we have 2000 number words, the input_dim is given as 2000.
+
+The output neurons should be 3 as there are three values in the target column of dataset.
+
+The activation function should be Softmax as it works better for the Multi class classification compared to Sigmoid.
+
 ![](https://github.com/rahul1555/python-2020/blob/master/DL%20ICP3/documentation/1.png)
 ![](https://github.com/rahul1555/python-2020/blob/master/DL%20ICP3/documentation/2.png)
 ![](https://github.com/rahul1555/python-2020/blob/master/DL%20ICP3/documentation/3.png)
